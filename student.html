@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal Dashboard</title>
+    <style>
+        :root {
+            --primary-color: #2b6cb0;
+            --bg-color: #f7fafc;
+            --text-color: #2d3748;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 { margin: 0; font-size: 24px; }
+        p { margin: 5px 0 0 0; opacity: 0.9; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .grid { grid-template-columns: 1fr 2fr; }
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            font-size: 18px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+        }
+
+        /* Profile details styling */
+        .profile-info p {
+            margin: 10px 0;
+            font-size: 15px;
+        }
+        .profile-info strong { color: #4a5568; }
+OBOBOB
+        /* Table styling */
+        table {
+OBOBOB            width: 100%;
+OBOBOB            border-collapse: collapse;
+            margin-top: 10px;
+        }
+OBOBOB
+        th, td {
+OBOBOB            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th { background-color: #edf2f7; font-weight: 600; }
+        tr:hover { background-color: #f8fafc; }
+
+        .badge {
+            background-color: #c6f6d5;
+            color: #22543d;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Dashboard Header -->
+        <header>
+            <h1>Academic Portal</h1>
+            <p>Welcome back to your workspace</p>
+        </header>
+
+        <div class="grid">
+OBOBOB            <!-- Left Column: Profile Card -->
+            <section class="card profile-info">
+OBOBOB                <h2>Student Information</h2>
+                <p><strong>Name:</strong> Alex Mercer</p>
+                <p><strong>ID Number:</strong> STU-2026-8941</p>
+                <p><strong>Major:</strong> Computer Science</p>
+                <p><strong>Classification:</strong> Junior (Year 3)</p>
+                <p><strong>GPA:</strong> 3.84 / 4.00</p>
+            </section>
+
+            <!-- Right Column: Schedule & Grades Card -->
+OBOBOB            <section class="card">
+                <h2>Current Term Courses</h2>
+OBOBOB                <table>
+                    <thead>
+OBOBOB                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Credits</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS-301</td>
+                            <td>Data Structures & Algorithms</td>
+                            <td>4</td>
+                            <td><span class="badge">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>CS-305</td>
+                            <td>Software Engineering</td>
+                            <td>3</td>
+                            <td><span class="badge">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>MATH-210</td>
+                            <td>Linear Algebra</td>
+                            <td>3</td>
+                            <td><span class="badge">Active</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
+
